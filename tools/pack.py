@@ -30,7 +30,7 @@ import zipfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-IGNORED_DIRS = {"mr101freaking", "old-VerdigrisFoundry", "tools", "dist", "META-INF"}  # never treated as packs
+IGNORED_DIRS = {"mr101freaking", "_legacy", "tools", "dist", "META-INF"}  # never treated as packs
 JAR_NAME = "TFCColonyStyles-{version}.jar"  # {version} comes from the git tag
 MINECRAFT_VERSION = "1.21.1"
 NEO_VERSION_RANGE = "[21.1,)"
