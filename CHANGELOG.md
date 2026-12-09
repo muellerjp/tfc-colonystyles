@@ -7,6 +7,8 @@ All notable changes to this structure pack are documented here.
 ### Added
 
 - **tools:** Add textconv diff driver for .blueprint files
+- **tools:** Add git clean filter for volatile blueprint metadata
+- **VerdigrisFoundry:** Restore Warehouse5 and add planning placeholders
 
 ### Fixed
 
@@ -16,6 +18,7 @@ All notable changes to this structure pack are documented here.
 
 - **gitignore:** Ignore untracked top-level folders
 - **tools:** Ignore _legacy folder instead of old-VerdigrisFoundry
+- **VerdigrisFoundry:** Normalise blueprint metadata
 
 ## [0.0.1] - 2026-10-30
 
