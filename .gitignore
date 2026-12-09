@@ -1,3 +1,11 @@
+# Ignore every top-level folder except the ones tracked in the repo.
+# To track a new folder, add a matching "!/<folder>/" line here.
+/*/
+!/.github/
+!/META-INF/
+!/VerdigrisFoundry/
+!/tools/
+
 # Build output
 /dist/
 RELEASE_NOTES.md
