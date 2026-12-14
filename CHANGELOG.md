@@ -13,6 +13,7 @@ All notable changes to this structure pack are documented here.
 ### Fixed
 
 - **VerdigrisFoundry:** Rename crusher huts and resync from scans
+- **VerdigrisFoundry:** Use solid substitution for natural ground
 
 ### Maintenance
 
