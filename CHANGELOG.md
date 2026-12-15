@@ -21,6 +21,7 @@ All notable changes to this structure pack are documented here.
 - **gitignore:** Ignore untracked top-level folders
 - **tools:** Ignore _legacy folder instead of old-VerdigrisFoundry
 - **VerdigrisFoundry:** Normalise blueprint metadata
+- **VerdigrisFoundry:** Bump pack version to 2
 
 ## [0.0.1] - 2026-10-30
 
