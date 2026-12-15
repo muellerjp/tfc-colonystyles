@@ -9,6 +9,7 @@ All notable changes to this structure pack are documented here.
 - **tools:** Add textconv diff driver for .blueprint files
 - **tools:** Add git clean filter for volatile blueprint metadata
 - **VerdigrisFoundry:** Restore Warehouse5 and add planning placeholders
+- **VerdigrisFoundry:** Vary bookshelf fill in libraries and universities
 
 ### Fixed
 
