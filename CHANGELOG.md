@@ -8,6 +8,10 @@ All notable changes to this structure pack are documented here.
 
 - **VerdigrisFoundry:** Add category icons
 
+### Fixed
+
+- **VerdigrisFoundry:** Keep terrain in miner hut blueprints
+
 ## [0.0.2] - 2026-12-15
 
 ### Added
